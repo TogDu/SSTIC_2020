@@ -1,0 +1,8 @@
+2020-04-02 10:57:09 Starting backup daemon...
+2048 SHA256:71as+UT4U87vlrPZ78t1vIowemSPCWqR8117x9zk8qU cardno:000612042555 (RSA)
+2020-04-02 10:57:10 Starting new backup
+2020-04-02 10:57:10 Downloading backup
+2020-04-02 10:57:11 Copying on external drive
+2020-04-02 10:57:12 Cleanup
+./backup.sh: ligne 44: srm : commande introuvable
+2020-04-02 10:57:12 Wait
